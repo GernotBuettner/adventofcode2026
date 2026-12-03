@@ -1,7 +1,5 @@
 
-# 👋 Welcome to my GitHub profile!
-
-## 🎄 Advent of Code
+# 🎁🍬 Progress Tracker 🍬🎁
 
 <!-- AOC-START -->
 Progress will appear here automatically.
