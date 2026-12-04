@@ -5,13 +5,13 @@
 
 ## 🎄 Advent of Code 2026
 
-**4/50 stars** · **2/25 days** · **8% complete**
+**5/50 stars** · **3/25 days** · **10% complete**
 
 | Puzzle | Progress | Stars |
 |:---|:---:|:---:|
 | Day 01 | ⭐ ⭐ | 2/2 |
 | Day 02 | ⭐ ⭐ | 2/2 |
-| Day 03 | ⬜ ⬜ | 0/2 |
+| Day 03 | ⭐ ☆ | 1/2 |
 | Day 04 | ⬜ ⬜ | 0/2 |
 | Day 05 | ⬜ ⬜ | 0/2 |
 | Day 06 | ⬜ ⬜ | 0/2 |
@@ -35,7 +35,7 @@
 | Day 24 | ⬜ ⬜ | 0/2 |
 | Day 25 | ⬜ ⬜ | 0/2 |
 
-<sub>Last updated: 2026-12-04 07:08 UTC</sub>
+<sub>Last updated: 2026-12-04 14:33 UTC</sub>
 
 [Visit Advent of Code 2026](https://adventofcode.com/2026)
 
