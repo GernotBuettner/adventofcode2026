@@ -64,7 +64,7 @@ percentage = round(stars / 50 * 100)
 now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
 progress = f"""
-## 🎄 Advent of Code {YEAR}
+## 🎄 Advent of Code {YEAR} 🎄
 
 **{stars}/50 stars** · **{solved_days}/25 days** · **{percentage}% complete**
 
