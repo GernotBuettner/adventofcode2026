@@ -2,8 +2,9 @@
 name: Advent of Code Progress
 
 on:
-  schedule:
-    - cron: "15 * * 12 *"
+  push:
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
